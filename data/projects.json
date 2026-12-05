@@ -111,5 +111,14 @@
       "algorithme",
       "apprentissage"
     ]
+  },
+  "dreamcatchr": {
+    "name": "dreamcatchr",
+    "description": "The best app for all your dreams.",
+    "status": "dormant",
+    "repo": "https://github.com/slashome/dreamcatchr",
+    "tags": [
+      "idée"
+    ]
   }
 }
